@@ -1,0 +1,15 @@
+PASS fixed task retained
+PASS flexible task avoids fixed time
+PASS priority ordering
+PASS preferred time preserved
+PASS fixed conflicts reported
+PASS back-to-back tasks do not overlap
+PASS unfit task is retained unscheduled
+PASS completed task not moved
+PASS out-of-window warning
+PASS invalid duration rejected
+PASS invalid time rejected
+PASS duplicate ID rejected
+PASS fixed without time rejected
+PASS midnight overflow rejected
+14 tests passed
